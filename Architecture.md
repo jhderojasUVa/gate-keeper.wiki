@@ -1,5 +1,3 @@
-# Architecture
-
 This page documents Gate Keeper's internal architecture: component boundaries, data flow, process topology, and design decisions.
 
 ---
